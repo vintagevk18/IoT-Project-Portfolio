@@ -1,0 +1,1 @@
+Install Mosquitto and run `mosquitto` (localhost:1883).
